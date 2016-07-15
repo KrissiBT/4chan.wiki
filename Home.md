@@ -1,0 +1,1 @@
+Its a script to download pictures from a 4chan thread(used by me to download wallpapers)
